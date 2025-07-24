@@ -670,7 +670,6 @@ PRODUCT_PACKAGES += \
     libwfdutils_proprietary \
     libasphere \
     libdiraceffect_NT \
-    libshoebox \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     com.qti.eeprom.abra_qtech_p24c128e_imx766_eeprom \
     com.qti.eeprom.abra_qtech_p24c128e_s5kjn1_eeprom \
